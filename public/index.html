@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NURA - Avatar Terapéutico</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>NURA</h1>
+            <p class="subtitle">Avatar Terapéutico para Neurorehabilitación</p>
+            <div class="difficulty-indicator">
+                <span>Dificultad: </span>
+                <span id="difficulty-level">1</span>
+            </div>
+        </header>
+
+        <div class="chat-container">
+            <div id="chat-messages" class="chat-messages">
+                <!-- Los mensajes se agregarán dinámicamente aquí -->
+            </div>
+        </div>
+
+        <div class="input-container">
+            <input 
+                type="text" 
+                id="user-input" 
+                placeholder="Escribe tu mensaje aquí..."
+                autocomplete="off"
+            />
+            <button id="send-button" class="btn btn-primary">Enviar</button>
+            <button id="voice-button" class="btn btn-secondary">🎤 Hablar</button>
+        </div>
+
+        <div id="voice-status" class="voice-status"></div>
+    </div>
+
+    <script src="chat.js"></script>
+</body>
+</html>

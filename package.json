@@ -1,0 +1,20 @@
+{
+  "name": "avatar-terapeutico-nura",
+  "version": "1.0.0",
+  "description": "Avatar terapéutico NURA para neurorehabilitación en entornos NeuroSync-NEUDRASIL",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "keywords": [
+    "avatar",
+    "neurorehabilitacion",
+    "terapia",
+    "chatbot"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

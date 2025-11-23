@@ -1,0 +1,145 @@
+[
+  {
+    "timestamp": "2025-11-23T20:43:35.723Z",
+    "user_input": "HOLA",
+    "avatar_response": "Hola, me llamo NURA. Estoy aquí para apoyarte durante esta actividad.",
+    "metrics": {
+      "task_success_rate": 0.85,
+      "reaction_time_ms": 748
+    },
+    "difficulty": 2,
+    "response_type": "success"
+  },
+  {
+    "timestamp": "2025-11-23T20:43:57.810Z",
+    "user_input": "un decálogo hola",
+    "avatar_response": "Hola, soy NURA. Estoy aquí para acompañarte en esta sesión de neurorehabilitación.",
+    "metrics": {
+      "task_success_rate": 0.66,
+      "reaction_time_ms": 1026
+    },
+    "difficulty": 2,
+    "response_type": "medium"
+  },
+  {
+    "timestamp": "2025-11-23T20:44:01.770Z",
+    "user_input": "Hola Me llamo Silvana",
+    "avatar_response": "Hola, me llamo NURA. Estoy aquí para apoyarte durante esta actividad.",
+    "metrics": {
+      "task_success_rate": 0.69,
+      "reaction_time_ms": 982
+    },
+    "difficulty": 2,
+    "response_type": "medium"
+  },
+  {
+    "timestamp": "2025-11-23T20:44:20.502Z",
+    "user_input": "Hola Necesito ayuda",
+    "avatar_response": "Bienvenido, soy NURA. Vamos a trabajar juntos en esta sesión terapéutica.",
+    "metrics": {
+      "task_success_rate": 0.51,
+      "reaction_time_ms": 1078
+    },
+    "difficulty": 2,
+    "response_type": "medium"
+  },
+  {
+    "timestamp": "2025-11-23T20:44:24.506Z",
+    "user_input": "Hola Necesito ayuda",
+    "avatar_response": "Hola, me llamo NURA. Estoy aquí para apoyarte durante esta actividad.",
+    "metrics": {
+      "task_success_rate": 0.76,
+      "reaction_time_ms": 794
+    },
+    "difficulty": 2,
+    "response_type": "medium"
+  },
+  {
+    "timestamp": "2025-11-23T20:45:34.004Z",
+    "user_input": "HOLA",
+    "avatar_response": "Hola, me llamo NURA. Estoy aquí para apoyarte durante esta actividad.",
+    "metrics": {
+      "task_success_rate": 0.51,
+      "reaction_time_ms": 1000
+    },
+    "difficulty": 2,
+    "response_type": "medium"
+  },
+  {
+    "timestamp": "2025-11-23T20:45:40.342Z",
+    "user_input": "Hola",
+    "avatar_response": "Bienvenido, soy NURA. Vamos a trabajar juntos en esta sesión terapéutica.",
+    "metrics": {
+      "task_success_rate": 0.87,
+      "reaction_time_ms": 792
+    },
+    "difficulty": 3,
+    "response_type": "success"
+  },
+  {
+    "timestamp": "2025-11-23T20:48:49.458Z",
+    "user_input": "ME SIENTO UN POCO CANSADA",
+    "avatar_response": "Fantástico trabajo. Sigue así.",
+    "metrics": {
+      "task_success_rate": 0.93,
+      "reaction_time_ms": 652
+    },
+    "difficulty": 3,
+    "response_type": "success"
+  },
+  {
+    "timestamp": "2025-11-23T20:49:00.083Z",
+    "user_input": "ME SIENTO UN POCO CANSADA",
+    "avatar_response": "Bien hecho, cada vez mejor.",
+    "metrics": {
+      "task_success_rate": 0.5,
+      "reaction_time_ms": 1235
+    },
+    "difficulty": 3,
+    "response_type": "medium"
+  },
+  {
+    "timestamp": "2025-11-23T20:54:44.544Z",
+    "user_input": "HOLA",
+    "avatar_response": "Hola, me llamo NURA. Estoy aquí para apoyarte durante esta actividad.",
+    "metrics": {
+      "task_success_rate": 0.93,
+      "reaction_time_ms": 660
+    },
+    "difficulty": 2,
+    "response_type": "success"
+  },
+  {
+    "timestamp": "2025-11-23T20:55:05.520Z",
+    "user_input": "Hola cómo estás",
+    "avatar_response": "Hola, soy NURA. Estoy aquí para acompañarte en esta sesión de neurorehabilitación.",
+    "metrics": {
+      "task_success_rate": 0.78,
+      "reaction_time_ms": 605
+    },
+    "difficulty": 2,
+    "response_type": "success"
+  },
+  {
+    "timestamp": "2025-11-23T20:55:08.774Z",
+    "user_input": "Hola cómo estás",
+    "avatar_response": "Hola, soy NURA. Estoy aquí para acompañarte en esta sesión de neurorehabilitación.",
+    "metrics": {
+      "task_success_rate": 0.82,
+      "reaction_time_ms": 704
+    },
+    "difficulty": 3,
+    "response_type": "success"
+  },
+  {
+    "timestamp": "2025-11-23T20:55:17.032Z",
+    "user_input": "bien y tú",
+    "avatar_response": "¡Me alegra que te sientas bien! Ese es el espíritu. Sigamos así.",
+    "metrics": {
+      "task_success_rate": 0.4,
+      "reaction_time_ms": 1437
+    },
+    "difficulty": 2,
+    "response_type": "success"
+  }
+]
